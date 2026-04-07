@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>😎Even or Odd Game😎</h1>
+      <h2 id="numberDisplay">Number: 0</h2>
+
+      <div class="buttons">
+        <button id="evenBtn" onclick="guessEven()">Even</button>
+        <button id="oddBtn" onclick="guessOdd()">Odd</button>
+      </div>
+
+      <h2 id="result"></h2>
+
+      <div class="streak-counter">
+        <h2>Current Streak: <span id="currentStreak">0</span></h2>
+        <h2>Highest Streak: <span id="highestStreak">0</span></h2>
+      </div>
+
+      <div class="game-info">
+        <h2>Time Left: <span id="timer">10</span> seconds</h2>
+        <h2>Attempts Left: <span id="attemptsLeft">5</span></h2>
+      </div>
+
+      <button id="resetBtn" onclick="resetGame()">Reset Game</button>
+      <h2 id="gameOverMessage" >Game Over!</h2>
+    </div>
+    <script src="./main.js"></script>
+  </body>
+</html>

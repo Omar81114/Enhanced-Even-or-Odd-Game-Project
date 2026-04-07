@@ -1,0 +1,35 @@
+body{
+    color: rgb(176, 228, 204);
+    background-color: rgb(40, 90, 72);
+    text-align: center;
+}
+h1{
+    text-shadow: 5px 5px 5px;
+    border-color: rgb(176, 228, 204);
+    border-style: dotted;
+    border-radius: 67px;
+    padding: 10px;
+    margin: 50px auto;
+    width: 300px;
+}
+h2{
+    border-style: double;
+    border-radius: 67px;
+}
+button{
+    font-size: 30px;
+    font-family: cursive;
+    color: rgb(40, 90, 72);
+    background-color: rgb(176, 228, 204);
+    width: 300px;
+    border-color: green;
+    border-style: groove;
+    border-radius: 67px
+    ;
+}
+#gameOverMessage{
+    display: none;
+}
+#resetBtn{
+    display: none;
+}
